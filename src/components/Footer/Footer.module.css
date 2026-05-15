@@ -1,0 +1,42 @@
+.footer {
+  border-top: 1px solid var(--glass-border);
+  padding: 40px 0;
+  margin-top: 80px;
+  background: rgba(5, 5, 15, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.copyright {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+}
+
+.links a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.links a:hover {
+  color: var(--accent-pink);
+}
+
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+}

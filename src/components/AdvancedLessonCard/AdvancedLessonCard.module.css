@@ -1,0 +1,167 @@
+.card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 40px;
+  margin: 60px 0;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: var(--text-primary);
+  border-bottom: 2px solid var(--glass-border);
+  padding-bottom: 15px;
+  margin-bottom: 10px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sectionTitle {
+  font-family: 'Space Grotesk', sans-serif;
+  color: var(--accent-blue);
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.shortDesc {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.useCasesList {
+  list-style-type: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.useCasesList li {
+  background: rgba(14, 165, 233, 0.1);
+  padding: 10px 15px;
+  border-radius: 8px;
+  border-left: 3px solid var(--accent-blue);
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.logicBox {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px dashed var(--glass-border);
+  text-align: center;
+  font-family: monospace;
+  color: var(--accent-purple);
+  line-height: 1.8;
+}
+
+.demoContainer {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+.mistakeBox {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.wrong, .correct {
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.wrong {
+  background: rgba(255, 95, 86, 0.1);
+  border: 1px solid rgba(255, 95, 86, 0.3);
+}
+
+.correct {
+  background: rgba(39, 201, 63, 0.1);
+  border: 1px solid rgba(39, 201, 63, 0.3);
+}
+
+.mistakeTitle {
+  font-weight: bold;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.wrong .mistakeTitle { color: #ff5f56; }
+.correct .mistakeTitle { color: #27c93f; }
+
+.summaryBox {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(14, 165, 233, 0.1));
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 4px solid var(--accent-purple);
+}
+
+.summaryBox ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.summaryBox li {
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.challengeBox {
+  background: rgba(217, 70, 239, 0.1);
+  padding: 25px;
+  border-radius: 12px;
+  border: 2px dashed var(--accent-pink);
+  text-align: center;
+}
+
+.challengeTitle {
+  color: var(--accent-pink);
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+@media (max-width: 768px) {
+  .mistakeBox {
+    grid-template-columns: 1fr;
+  }
+}
+
+.toggleCodeBtn {
+  background: transparent;
+  color: var(--accent-blue);
+  border: 1px solid var(--accent-blue);
+  padding: 5px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.toggleCodeBtn:hover {
+  background: rgba(14, 165, 233, 0.1);
+}
